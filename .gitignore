@@ -1,0 +1,35 @@
+# IDE and Editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# PHP files
+vendor/
+composer.lock
+.env
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs and databases
+*.log
+*.sql
+*.sqlite
+/log/*
+!/log/.gitkeep
+
+# Cache and temporary files
+/cache/*
+!/cache/.gitkeep
+*.tmp
+*.temp
+
+# Configuration files with sensitive information
+config.php
+database.php
+
+# Uploaded files and media
+/uploads/*
+!/uploads/.gitkeep 
